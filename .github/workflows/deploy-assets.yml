@@ -1,0 +1,20 @@
+name: Put POS Pro files on release v3.5.2
+on:
+  push:
+    branches: ['deploy-*']
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join the installer and check it
+        run: |
+          cat upload/POS-Pro-Setup.part1 upload/POS-Pro-Setup.part2 upload/POS-Pro-Setup.part3 upload/POS-Pro-Setup.part4 > POS-Pro-Setup.exe
+          echo "94387a3f749bca6c58109370da98b101cff9dc6f0d09d66b53a4a35b55157da2  POS-Pro-Setup.exe" | sha256sum -c -
+          cp upload/POS-Pro.apk POS-Pro.apk
+      - name: Replace the files on release v3.5.2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload v3.5.2 POS-Pro-Setup.exe POS-Pro.apk --clobber --repo "${{ github.repository }}"
