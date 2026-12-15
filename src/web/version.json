@@ -1,0 +1,13 @@
+{
+  "version": "3.25.7",
+  "date": "2026-12-15",
+  "notes": {
+    "si": "• 🔐 අලුත් device එකකට owner ගේ අවසරය (Approve) ඕනේ — දැනට පාවිච්චි කරන devices ස්වයංක්‍රීයව approve වෙනවා\n• Google Authenticator එකෙන් අලුත් device approve කරන්න පුළුවන් (Settings → Security)",
+    "en": "• 🔐 New devices need the owner's approval — devices already in use are approved automatically\n• Google Authenticator: approve a new device with the owner's 6-digit code (Settings → Security)"
+  },
+  "exe": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro-Setup.exe",
+  "exeSha256": "84fa80cead44d026e3d6a5ac07b62ffd2fe494861c2b6b2127caa3bfa2f28da0",
+  "exeSize": 112053233,
+  "apk": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro.apk",
+  "apkSize": 4981997
+}
