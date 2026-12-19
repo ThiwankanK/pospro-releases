@@ -1,0 +1,23 @@
+name: Build POS Pro Windows installer
+on:
+  push:
+    branches: ['build-*']
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: npm run dist
+      - run: Get-ChildItem dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: setup-exe
+          path: src/dist/POS-Pro-Setup-*.exe
+          retention-days: 3

@@ -1,0 +1,13 @@
+{
+  "version": "3.25.8",
+  "date": "2026-12-15",
+  "notes": {
+    "si": "• ✉ Email එක වැරදියට type කළොත් (gamail, gmial…) \"Did you mean …@gmail.com?\" — register කරද්දි email එක දෙපාරක්\n• 🔐 අලුත් device එකකට owner ගේ අවසරය + Google Authenticator (3.25.7)",
+    "en": "• ✉ Catches mistyped emails (gamail, gmial…): \"Did you mean …@gmail.com?\" — register asks for the email twice\n• 🔐 New devices need the owner's approval + Google Authenticator (3.25.7)"
+  },
+  "exe": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro-Setup.exe",
+  "exeSha256": "931c8df580a07767f3d96e98020d315f40abe7b92aa4cff11bd801ad322e3566",
+  "exeSize": 112055657,
+  "apk": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro.apk",
+  "apkSize": 4985149
+}
