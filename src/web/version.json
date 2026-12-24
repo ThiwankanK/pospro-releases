@@ -1,0 +1,13 @@
+{
+  "version": "3.25.10",
+  "date": "2026-12-24",
+  "notes": {
+    "si": "• Customer → Account → Undo payment දැන් admin / manager ට වැඩ කරනවා (\"Approval failed\" ප්‍රශ්නය හැදුවා)\n• 📶 Data usage report · 🔐 approve කරපු device එකට sign out වුණාට පස්සේ ආයෙත් approval නෑ (3.25.9)",
+    "en": "• Customer → Account → Undo payment now works for admin / manager (fixed \"Approval failed\")\n• 📶 Data usage report · 🔐 an approved device keeps its approval after sign-out (3.25.9)"
+  },
+  "exe": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro-Setup.exe",
+  "exeSha256": "d8b679f81fe3fa9241b15a393fff70b95634e1834b6accbc69f2cc422ecad342",
+  "exeSize": 112057593,
+  "apk": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro.apk",
+  "apkSize": 4988341
+}
