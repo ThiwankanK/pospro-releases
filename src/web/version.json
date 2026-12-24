@@ -1,0 +1,13 @@
+{
+  "version": "3.25.9",
+  "date": "2026-12-19",
+  "notes": {
+    "si": "• 📶 Settings → Data usage: මේ device එකේ data කොච්චර ගියාද (අද / දින 7 / මාසය)\n• 🔐 Password වෙනස් කළාට / sign out වුණාට පස්සේ approve කරපු device එකට ආයෙත් approval අහන්නේ නෑ",
+    "en": "• 📶 Settings → Data usage: how much data this device used (today / 7 days / month)\n• 🔐 An approved device no longer asks for approval again after a password change or sign-out"
+  },
+  "exe": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro-Setup.exe",
+  "exeSha256": "edab119f3c91da96324e7e16638b9b9a193879764840f4477f8b9dffae9298b1",
+  "exeSize": 112057550,
+  "apk": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro.apk",
+  "apkSize": 4988225
+}
