@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><title>POS Pro</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' file: data:">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#16232c;font-family:system-ui,"Segoe UI","Nirmala UI","Iskoola Pota",sans-serif;color:#1d2a33;padding:24px}
+.w{max-width:860px;width:100%}.top{color:#fff;text-align:center;margin-bottom:22px}
+.l{width:60px;height:60px;border-radius:16px;background:#1668DC;color:#fff;font:700 30px system-ui;display:grid;place-items:center;margin:0 auto 12px}
+h1{margin:0;font-size:26px}.top p{color:#9fb1bc;margin:6px 0 0}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.g{grid-template-columns:1fr}}
+.c{background:#fff;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px;border:3px solid transparent;cursor:pointer;transition:border-color .15s,transform .15s}
+.c:hover{border-color:#1668DC;transform:translateY(-2px)}
+.c h2{margin:0;font-size:20px}.tag{font-size:12px;font-weight:700;color:#1668DC;letter-spacing:.04em}
+ul{margin:4px 0 8px;padding-left:18px;line-height:1.7;color:#3b4a54;font-size:14px}.si{color:#5c6b74;font-size:13px;line-height:1.6}
+button{margin-top:auto;background:#1668DC;color:#fff;border:0;border-radius:10px;padding:13px;font-size:16px;font-weight:600;cursor:pointer}
+.c.off button{background:#1d2a33}.f{color:#7f939f;text-align:center;font-size:12.5px;margin-top:18px}
+</style></head><body><div class="w">
+<div class="top"><div class="l">P</div><h1>Welcome to POS Pro</h1><p>How will this computer be used? · මේ computer එක පාවිච්චි කරන්නේ කොහොමද?</p></div>
+<div class="g">
+  <div class="c" data-m="online"><span class="tag">ONLINE + OFFLINE</span><h2>Shop account</h2>
+    <ul><li>Several tills / computers / phones share one shop</li><li>Keeps selling when the internet is down, syncs when it is back</li><li>Owner can check sales from anywhere</li><li>Needs internet the first time</li></ul>
+    <div class="si">Tills කිහිපයක් එකම shop එකට. Internet නැති වෙලාවටත් විකුණන්න පුළුවන්.</div>
+    <button>Use online shop</button></div>
+  <div class="c off" data-m="offline"><span class="tag">OFFLINE ONLY</span><h2>This computer only</h2>
+    <ul><li>No internet ever needed</li><li>All data stays on this computer</li><li>One computer (cashiers can share it with shifts)</li><li>Use the automatic folder backup!</li></ul>
+    <div class="si">Internet කොහෙත්ම ඕනේ නෑ. Data තියෙන්නේ මේ computer එකේ විතරයි.</div>
+    <button>Use offline on this computer</button></div>
+</div>
+<div class="f">You can switch later: press <b>Alt</b> → POS Pro → Switch mode.</div>
+<div class="f" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:22px"><img src="web/brand/qyntrix-mark.png" alt="" style="width:26px;height:26px;border-radius:7px"><span>Software by <b style="color:#fff">Qyntrix IT Solutions</b></span></div></div>
+<script>
+document.querySelectorAll('[data-m]').forEach(c => c.onclick = () => window.posDesktop.chooseMode(c.dataset.m));
+</script></body></html>

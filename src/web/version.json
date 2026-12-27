@@ -1,0 +1,13 @@
+{
+  "version": "3.25.11",
+  "date": "2026-12-24",
+  "notes": {
+    "si": "• 💲 බිලක Price adjustment: බිල මුල් දවසේම තියාගෙන, අද වැඩිපුර ගත්ත ගාණ ආපහු දෙන්න (cash / card / bank / ණයෙන් අඩු කරන්න)\n• Cash received කොටුව හිස්ව තිබ්බොත් බිල ඉබේම final වෙන්නේ නෑ — දෙපාරක් ඔබන්න ඕනේ\n• Undo payment approval හැදුවා (3.25.10)",
+    "en": "• 💲 Price adjustment on a bill: keep the bill on its own day and give back the overcharge today (cash / card / bank / off the credit)\n• An empty \"Cash received\" box no longer finishes the bill by itself\n• Undo payment approval fixed (3.25.10)"
+  },
+  "exe": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro-Setup.exe",
+  "exeSha256": "86bdc0ac01f631e023d4d0ca449c6dddcf756fd2ba36b74c68bef0ec350fd6df",
+  "exeSize": 112058722,
+  "apk": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro.apk",
+  "apkSize": 4990297
+}
