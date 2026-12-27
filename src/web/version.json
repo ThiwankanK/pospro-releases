@@ -1,0 +1,13 @@
+{
+  "version": "3.25.12",
+  "date": "2026-12-27",
+  "notes": {
+    "si": "• ගණන් සතයට හරියටම: Rs 10.05 බිලට 10% discount එක දැන් 1.01 (කලින් 1.00); refund / undo වගේ minus ගණන් round වීමත් හැදුවා\n• Receipt එකේ refunded ගණන app එකේ ගණනට ගැළපෙනවා\n• 💲 Price adjustment, cash කොටුව හිස්ව බිල final නොවීම (3.25.11)",
+    "en": "• Money to the exact cent: 10% off Rs 10.05 is now 1.01 (was 1.00); minus amounts (refunds, undo) round the same way\n• The receipt's refunded total now matches the app\n• 💲 Price adjustment, empty cash box no longer finishes the bill (3.25.11)"
+  },
+  "exe": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro-Setup.exe",
+  "exeSha256": "cbc7da25f03e4c4fd93e19b756292a8f64334b4f9b2110ac2b38b68a1147b2a0",
+  "exeSize": 112058805,
+  "apk": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro.apk",
+  "apkSize": 4990465
+}
