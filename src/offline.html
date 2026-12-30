@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><title>POS Pro</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<style>
+body{margin:0;height:100vh;display:grid;place-items:center;background:#16232c;font-family:system-ui,"Segoe UI","Iskoola Pota","Nirmala UI",sans-serif;color:#1d2a33}
+.c{background:#fff;border-radius:16px;padding:32px 36px;max-width:440px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.l{width:56px;height:56px;border-radius:14px;background:#0E7A5E;color:#fff;font:700 28px system-ui;display:grid;place-items:center;margin:0 auto 14px}
+h2{margin:0 0 8px}p{line-height:1.6;color:#4a5963;margin:6px 0}small{color:#8a979f}
+button{margin-top:18px;background:#0E7A5E;color:#fff;border:0;border-radius:10px;padding:12px 28px;font-size:16px;font-weight:600;cursor:pointer}
+</style></head><body><div class="c"><div class="l">P</div>
+<h2>Internet connection needed</h2>
+<p>POS Pro needs the internet <b>the first time</b> it opens on this computer. After that it also works offline.</p>
+<p>පළමු වතාවට open කරනකොට internet ඕනේ. ඊට පස්සේ internet නැතුවත් වැඩ කරනවා.</p>
+<small id="e"></small><br><button id="b">Try again</button></div>
+<script>
+const q = new URLSearchParams(location.search);
+document.getElementById('e').textContent = q.get('err') ? '(' + q.get('err') + ')' : '';
+const go = () => { location.href = q.get('url') || 'https://pospro-lk.web.app/'; };
+document.getElementById('b').onclick = go;
+window.addEventListener('online', go);
+</script></body></html>

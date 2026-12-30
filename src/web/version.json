@@ -1,0 +1,13 @@
+{
+  "version": "3.25.13",
+  "date": "2026-12-27",
+  "notes": {
+    "si": "• ⏳ උඩ bar එකේ online යන්න ඉතුරු bills ගාණ (\"Offline · 12 bills waiting\") සහ අන්තිම sync වෙලාව\n• Bills යවලා ඉවර නැතුව sign out කරන්න ගියොත් warning — bills නැති වෙන්නේ නෑ\n• ගණන් සතයට හරියටම (3.25.12)",
+    "en": "• ⏳ The top bar shows bills not yet online (\"Offline · 12 bills waiting\") and the last sync time\n• Signing out with bills still waiting now warns first — bills are not lost by mistake\n• Money to the exact cent (3.25.12)"
+  },
+  "exe": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro-Setup.exe",
+  "exeSha256": "1b87b78502d2a456afc4f0824bdf7e39925c805500fc9cf532ae20aed7c9036b",
+  "exeSize": 112059810,
+  "apk": "https://github.com/ThiwankanK/pospro-releases/releases/latest/download/POS-Pro.apk",
+  "apkSize": 4992057
+}
