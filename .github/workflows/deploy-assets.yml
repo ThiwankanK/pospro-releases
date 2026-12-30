@@ -12,7 +12,7 @@ jobs:
       - name: Join the installer and check it
         run: |
           cat upload/POS-Pro-Setup.part1 upload/POS-Pro-Setup.part2 upload/POS-Pro-Setup.part3 upload/POS-Pro-Setup.part4 > POS-Pro-Setup.exe
-          echo "1b87b78502d2a456afc4f0824bdf7e39925c805500fc9cf532ae20aed7c9036b  POS-Pro-Setup.exe" | sha256sum -c -
+          echo "f704b57ad96dd8487612ba9e17077551218bdc764a9ceabac82f5d7da09f5d78  POS-Pro-Setup.exe" | sha256sum -c -
           cp upload/POS-Pro.apk POS-Pro.apk
       - name: Replace the files on release v3.5.2
         env:
